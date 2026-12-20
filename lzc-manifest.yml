@@ -8,8 +8,8 @@ application:
 services:
   musicdl:
     # guohuiyuan/go-music-dl
-    # upstream: guohuiyuan/go-music-dl:1.1.10
-    image: docker.1ms.run/guohuiyuan/go-music-dl:1.1.10
+    # upstream: guohuiyuan/go-music-dl:1.1.11
+    image: docker.1ms.run/guohuiyuan/go-music-dl:1.1.11
     user: root
     command: "./music-dl web --port 8080 --no-browser "
     environment:
